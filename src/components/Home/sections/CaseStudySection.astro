@@ -1,0 +1,573 @@
+---
+// Case Study Carousel Section Component
+---
+
+<section class="bg-black py-20">
+  <div class="max-w-7xl mx-auto px-4">
+    <!-- Section Header -->
+    <div class="text-center mb-16">
+      <h2 class="text-3xl md:text-4xl font-bold text-white font-mono uppercase tracking-wider mb-4">
+        Featured Case Studies
+      </h2>
+      <p class="text-gray-300 text-lg max-w-2xl mx-auto">
+        Detailed success stories from our contractor website projects
+      </p>
+    </div>
+
+    <!-- Carousel Container -->
+    <div class="relative overflow-hidden">
+      <!-- Carousel Track -->
+      <div class="case-carousel-track flex transition-transform duration-500 ease-in-out" id="case-carousel-track">
+        
+        <!-- Slide 1: Roofing Contractor -->
+        <div class="case-carousel-slide w-full flex-shrink-0">
+          <div class="grid lg:grid-cols-2 gap-12 items-center">
+            <!-- Website Mockup -->
+            <div class="relative">
+              <!-- Desktop Mockup -->
+              <div class="relative bg-gray-800 rounded-t-lg p-3 shadow-2xl">
+                <!-- Browser Bar -->
+                <div class="flex items-center space-x-2 mb-3">
+                  <div class="w-3 h-3 bg-red-500 rounded-full"></div>
+                  <div class="w-3 h-3 bg-yellow-500 rounded-full"></div>
+                  <div class="w-3 h-3 bg-green-500 rounded-full"></div>
+                  <div class="flex-1 bg-gray-700 rounded px-3 py-1 ml-4">
+                    <div class="text-xs text-gray-400">contractorgorilla.com</div>
+                  </div>
+                </div>
+                
+                <!-- Website Content -->
+                <div class="bg-white rounded overflow-hidden">
+                  <!-- Header -->
+                  <div class="bg-red-600 text-white p-4">
+                    <div class="flex items-center justify-between">
+                      <div class="font-bold text-lg">CONTRACTOR GORILLA</div>
+                      <div class="text-sm">CALL NOW: (555) 123-4567</div>
+                    </div>
+                  </div>
+                  
+                  <!-- Hero Section -->
+                  <div class="relative bg-gradient-to-r from-gray-800 to-gray-600 text-white p-8">
+                    <div class="absolute inset-0 bg-black bg-opacity-40"></div>
+                    <div class="relative z-10">
+                      <h1 class="text-2xl font-bold mb-2">DELIVERING SUPERIOR EXTERIOR</h1>
+                      <h2 class="text-xl mb-2">HOME IMPROVEMENT SOLUTIONS</h2>
+                      <h3 class="text-lg mb-4">FOR NEW JERSEY HOMEOWNERS</h3>
+                      <p class="text-sm mb-4">Your local exterior improvement experts. Family owned and operated for over 30 years.</p>
+                      <button class="bg-red-600 text-white px-6 py-2 rounded font-semibold">
+                        Request a Free Estimate
+                      </button>
+                    </div>
+                  </div>
+                  
+                  <!-- Services Section -->
+                  <div class="p-6 grid grid-cols-3 gap-4 text-center">
+                    <div class="text-sm">
+                      <div class="w-12 h-12 bg-red-100 rounded-full mx-auto mb-2 flex items-center justify-center">
+                        <svg class="w-6 h-6 text-red-600" fill="currentColor" viewBox="0 0 20 20">
+                          <path d="M10.707 2.293a1 1 0 00-1.414 0l-7 7a1 1 0 001.414 1.414L4 10.414V17a1 1 0 001 1h2a1 1 0 001-1v-2a1 1 0 011-1h2a1 1 0 011 1v2a1 1 0 001 1h2a1 1 0 001-1v-6.586l.293.293a1 1 0 001.414-1.414l-7-7z"/>
+                        </svg>
+                      </div>
+                      <div class="font-semibold">Roofing</div>
+                    </div>
+                    <div class="text-sm">
+                      <div class="w-12 h-12 bg-red-100 rounded-full mx-auto mb-2 flex items-center justify-center">
+                        <svg class="w-6 h-6 text-red-600" fill="currentColor" viewBox="0 0 20 20">
+                          <path d="M3 4a1 1 0 011-1h12a1 1 0 011 1v2a1 1 0 01-1 1H4a1 1 0 01-1-1V4zM3 10a1 1 0 011-1h6a1 1 0 011 1v6a1 1 0 01-1 1H4a1 1 0 01-1-1v-6zM14 9a1 1 0 00-1 1v6a1 1 0 001 1h2a1 1 0 001-1v-6a1 1 0 00-1-1h-2z"/>
+                        </svg>
+                      </div>
+                      <div class="font-semibold">Siding</div>
+                    </div>
+                    <div class="text-sm">
+                      <div class="w-12 h-12 bg-red-100 rounded-full mx-auto mb-2 flex items-center justify-center">
+                        <svg class="w-6 h-6 text-red-600" fill="currentColor" viewBox="0 0 20 20">
+                          <path d="M4 4a2 2 0 00-2 2v8a2 2 0 002 2h12a2 2 0 002-2V6a2 2 0 00-2-2H4zm12 2v8H4V6h12z"/>
+                        </svg>
+                      </div>
+                      <div class="font-semibold">Windows</div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              
+              <!-- Mobile Mockup -->
+              <div class="absolute -bottom-8 -right-8 w-32 bg-gray-800 rounded-lg p-2 shadow-xl">
+                <div class="bg-white rounded overflow-hidden">
+                  <div class="bg-red-600 text-white p-2 text-xs text-center font-bold">
+                    CONTRACTOR GORILLA
+                  </div>
+                  <div class="p-2 text-xs">
+                    <div class="font-semibold mb-1">DELIVERING SUPERIOR EXTERIOR</div>
+                    <div class="text-gray-600 mb-2">HOME IMPROVEMENT SOLUTIONS</div>
+                    <button class="bg-red-600 text-white px-2 py-1 rounded text-xs w-full">
+                      Request Estimate
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Case Study Content -->
+            <div class="space-y-6">
+              <div>
+                <h2 class="text-3xl md:text-4xl font-bold text-white font-mono uppercase tracking-wider mb-4">
+                  Roofing Contractor
+                </h2>
+                <h3 class="text-2xl font-bold text-amber-400 mb-6">Case Study</h3>
+              </div>
+
+              <!-- Star Rating -->
+              <div class="flex space-x-1 mb-6">
+                <svg class="w-8 h-8 text-orange-400" fill="currentColor" viewBox="0 0 20 20">
+                  <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
+                </svg>
+                <svg class="w-8 h-8 text-orange-400" fill="currentColor" viewBox="0 0 20 20">
+                  <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
+                </svg>
+                <svg class="w-8 h-8 text-orange-400" fill="currentColor" viewBox="0 0 20 20">
+                  <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
+                </svg>
+                <svg class="w-8 h-8 text-orange-400" fill="currentColor" viewBox="0 0 20 20">
+                  <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
+                </svg>
+                <svg class="w-8 h-8 text-orange-400" fill="currentColor" viewBox="0 0 20 20">
+                  <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
+                </svg>
+              </div>
+
+              <!-- Testimonial -->
+              <blockquote class="text-gray-300 text-lg leading-relaxed mb-6">
+                "I have worked with Aaron and the Contractor Gorilla team for four years with great success. They built our website and delivered a site beyond our expectations. It is beautiful and more importantly, we receive many leads from the site."
+              </blockquote>
+
+              <!-- Client Info -->
+              <div class="flex items-center space-x-4 mb-8">
+                <div class="w-12 h-12 bg-gray-700 rounded-full flex items-center justify-center">
+                  <span class="text-amber-400 font-semibold">RD</span>
+                </div>
+                <div>
+                  <div class="font-semibold text-white">Russ D.</div>
+                  <div class="text-gray-400">Lakewood, NJ</div>
+                </div>
+              </div>
+
+              <!-- CTA Button -->
+              <div>
+                <a href="/case-studies" class="inline-block bg-amber-400 hover:bg-amber-500 text-black px-8 py-3 rounded-md font-semibold font-mono uppercase tracking-wide transition-colors">
+                  View Case Study
+                </a>
+              </div>
+
+              <!-- Results Stats -->
+              <div class="grid grid-cols-3 gap-4 pt-8 border-t border-gray-800">
+                <div class="text-center">
+                  <div class="text-2xl font-bold text-amber-400 font-mono">300%</div>
+                  <div class="text-sm text-gray-400">Lead Increase</div>
+                </div>
+                <div class="text-center">
+                  <div class="text-2xl font-bold text-emerald-400 font-mono">2.5s</div>
+                  <div class="text-sm text-gray-400">Load Time</div>
+                </div>
+                <div class="text-center">
+                  <div class="text-2xl font-bold text-rose-400 font-mono">95%</div>
+                  <div class="text-sm text-gray-400">Mobile Score</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- Slide 2: HVAC Contractor -->
+        <div class="case-carousel-slide w-full flex-shrink-0">
+          <div class="grid lg:grid-cols-2 gap-12 items-center">
+            <!-- Website Mockup -->
+            <div class="relative">
+              <!-- Desktop Mockup -->
+              <div class="relative bg-gray-800 rounded-t-lg p-3 shadow-2xl">
+                <!-- Browser Bar -->
+                <div class="flex items-center space-x-2 mb-3">
+                  <div class="w-3 h-3 bg-red-500 rounded-full"></div>
+                  <div class="w-3 h-3 bg-yellow-500 rounded-full"></div>
+                  <div class="w-3 h-3 bg-green-500 rounded-full"></div>
+                  <div class="flex-1 bg-gray-700 rounded px-3 py-1 ml-4">
+                    <div class="text-xs text-gray-400">arcticairpros.com</div>
+                  </div>
+                </div>
+                
+                <!-- Website Content -->
+                <div class="bg-white rounded overflow-hidden">
+                  <!-- Header -->
+                  <div class="bg-blue-600 text-white p-4">
+                    <div class="flex items-center justify-between">
+                      <div class="font-bold text-lg">ARCTIC AIR PROS</div>
+                      <div class="text-sm">24/7 SERVICE: (555) 987-6543</div>
+                    </div>
+                  </div>
+                  
+                  <!-- Hero Section -->
+                  <div class="relative bg-gradient-to-r from-blue-800 to-blue-600 text-white p-8">
+                    <div class="absolute inset-0 bg-black bg-opacity-30"></div>
+                    <div class="relative z-10">
+                      <h1 class="text-2xl font-bold mb-2">PROFESSIONAL HVAC SERVICES</h1>
+                      <h2 class="text-xl mb-2">INSTALLATION • REPAIR • MAINTENANCE</h2>
+                      <h3 class="text-lg mb-4">SERVING PHOENIX & SURROUNDING AREAS</h3>
+                      <p class="text-sm mb-4">Licensed HVAC contractors with 20+ years experience. Emergency service available 24/7.</p>
+                      <button class="bg-blue-600 text-white px-6 py-2 rounded font-semibold">
+                        Schedule Service
+                      </button>
+                    </div>
+                  </div>
+                  
+                  <!-- Services Section -->
+                  <div class="p-6 grid grid-cols-3 gap-4 text-center">
+                    <div class="text-sm">
+                      <div class="w-12 h-12 bg-blue-100 rounded-full mx-auto mb-2 flex items-center justify-center">
+                        <svg class="w-6 h-6 text-blue-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 7v10a2 2 0 002 2h14a2 2 0 002-2V9a2 2 0 00-2-2H5a2 2 0 00-2-2z"/>
+                        </svg>
+                      </div>
+                      <div class="font-semibold">AC Repair</div>
+                    </div>
+                    <div class="text-sm">
+                      <div class="w-12 h-12 bg-blue-100 rounded-full mx-auto mb-2 flex items-center justify-center">
+                        <svg class="w-6 h-6 text-blue-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 18.657A8 8 0 016.343 7.343S7 9 9 10c0-2 .5-5 2.986-7C14 5 16.09 5.777 17.656 7.343A7.975 7.975 0 0120 13a7.975 7.975 0 01-2.343 5.657z"/>
+                        </svg>
+                      </div>
+                      <div class="font-semibold">Heating</div>
+                    </div>
+                    <div class="text-sm">
+                      <div class="w-12 h-12 bg-blue-100 rounded-full mx-auto mb-2 flex items-center justify-center">
+                        <svg class="w-6 h-6 text-blue-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 11H5m14 0a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2v-6a2 2 0 012-2m14 0V9a2 2 0 00-2-2M5 11V9a2 2 0 012-2m0 0V5a2 2 0 012-2h6a2 2 0 012 2v2M7 7h10"/>
+                        </svg>
+                      </div>
+                      <div class="font-semibold">Ductwork</div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              
+              <!-- Mobile Mockup -->
+              <div class="absolute -bottom-8 -right-8 w-32 bg-gray-800 rounded-lg p-2 shadow-xl">
+                <div class="bg-white rounded overflow-hidden">
+                  <div class="bg-blue-600 text-white p-2 text-xs text-center font-bold">
+                    ARCTIC AIR PROS
+                  </div>
+                  <div class="p-2 text-xs">
+                    <div class="font-semibold mb-1">PROFESSIONAL HVAC SERVICES</div>
+                    <div class="text-gray-600 mb-2">24/7 EMERGENCY SERVICE</div>
+                    <button class="bg-blue-600 text-white px-2 py-1 rounded text-xs w-full">
+                      Schedule Service
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Case Study Content -->
+            <div class="space-y-6">
+              <div>
+                <h2 class="text-3xl md:text-4xl font-bold text-white font-mono uppercase tracking-wider mb-4">
+                  HVAC Contractor
+                </h2>
+                <h3 class="text-2xl font-bold text-amber-400 mb-6">Case Study</h3>
+              </div>
+
+              <!-- Star Rating -->
+              <div class="flex space-x-1 mb-6">
+                <svg class="w-8 h-8 text-orange-400" fill="currentColor" viewBox="0 0 20 20">
+                  <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
+                </svg>
+                <svg class="w-8 h-8 text-orange-400" fill="currentColor" viewBox="0 0 20 20">
+                  <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
+                </svg>
+                <svg class="w-8 h-8 text-orange-400" fill="currentColor" viewBox="0 0 20 20">
+                  <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
+                </svg>
+                <svg class="w-8 h-8 text-orange-400" fill="currentColor" viewBox="0 0 20 20">
+                  <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
+                </svg>
+                <svg class="w-8 h-8 text-orange-400" fill="currentColor" viewBox="0 0 20 20">
+                  <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
+                </svg>
+              </div>
+
+              <!-- Testimonial -->
+              <blockquote class="text-gray-300 text-lg leading-relaxed mb-6">
+                "The new website has been a game-changer for our HVAC business. Emergency service calls increased by 250% and the online booking system saves us hours every week."
+              </blockquote>
+
+              <!-- Client Info -->
+              <div class="flex items-center space-x-4 mb-8">
+                <div class="w-12 h-12 bg-gray-700 rounded-full flex items-center justify-center">
+                  <span class="text-amber-400 font-semibold">MJ</span>
+                </div>
+                <div>
+                  <div class="font-semibold text-white">Mike J.</div>
+                  <div class="text-gray-400">Phoenix, AZ</div>
+                </div>
+              </div>
+
+              <!-- CTA Button -->
+              <div>
+                <a href="/case-studies" class="inline-block bg-amber-400 hover:bg-amber-500 text-black px-8 py-3 rounded-md font-semibold font-mono uppercase tracking-wide transition-colors">
+                  View Case Study
+                </a>
+              </div>
+
+              <!-- Results Stats -->
+              <div class="grid grid-cols-3 gap-4 pt-8 border-t border-gray-800">
+                <div class="text-center">
+                  <div class="text-2xl font-bold text-amber-400 font-mono">250%</div>
+                  <div class="text-sm text-gray-400">More Calls</div>
+                </div>
+                <div class="text-center">
+                  <div class="text-2xl font-bold text-emerald-400 font-mono">1.8s</div>
+                  <div class="text-sm text-gray-400">Load Time</div>
+                </div>
+                <div class="text-center">
+                  <div class="text-2xl font-bold text-rose-400 font-mono">98%</div>
+                  <div class="text-sm text-gray-400">Mobile Score</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- Slide 3: Plumbing Contractor -->
+        <div class="case-carousel-slide w-full flex-shrink-0">
+          <div class="grid lg:grid-cols-2 gap-12 items-center">
+            <!-- Website Mockup -->
+            <div class="relative">
+              <!-- Desktop Mockup -->
+              <div class="relative bg-gray-800 rounded-t-lg p-3 shadow-2xl">
+                <!-- Browser Bar -->
+                <div class="flex items-center space-x-2 mb-3">
+                  <div class="w-3 h-3 bg-red-500 rounded-full"></div>
+                  <div class="w-3 h-3 bg-yellow-500 rounded-full"></div>
+                  <div class="w-3 h-3 bg-green-500 rounded-full"></div>
+                  <div class="flex-1 bg-gray-700 rounded px-3 py-1 ml-4">
+                    <div class="text-xs text-gray-400">flowmasterplumbing.com</div>
+                  </div>
+                </div>
+                
+                <!-- Website Content -->
+                <div class="bg-white rounded overflow-hidden">
+                  <!-- Header -->
+                  <div class="bg-green-600 text-white p-4">
+                    <div class="flex items-center justify-between">
+                      <div class="font-bold text-lg">FLOW MASTER PLUMBING</div>
+                      <div class="text-sm">EMERGENCY: (555) 456-7890</div>
+                    </div>
+                  </div>
+                  
+                  <!-- Hero Section -->
+                  <div class="relative bg-gradient-to-r from-green-800 to-green-600 text-white p-8">
+                    <div class="absolute inset-0 bg-black bg-opacity-30"></div>
+                    <div class="relative z-10">
+                      <h1 class="text-2xl font-bold mb-2">24/7 PLUMBING SERVICES</h1>
+                      <h2 class="text-xl mb-2">REPAIRS • INSTALLATION • EMERGENCY</h2>
+                      <h3 class="text-lg mb-4">SERVING DENVER & METRO AREA</h3>
+                      <p class="text-sm mb-4">Licensed plumbers available around the clock. No job too big or small.</p>
+                      <button class="bg-green-600 text-white px-6 py-2 rounded font-semibold">
+                        Call Now
+                      </button>
+                    </div>
+                  </div>
+                  
+                  <!-- Services Section -->
+                  <div class="p-6 grid grid-cols-3 gap-4 text-center">
+                    <div class="text-sm">
+                      <div class="w-12 h-12 bg-green-100 rounded-full mx-auto mb-2 flex items-center justify-center">
+                        <svg class="w-6 h-6 text-green-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19.428 15.428a2 2 0 00-1.022-.547l-2.387-.477a6 6 0 00-3.86.517l-.318.158a6 6 0 01-3.86.517L6.05 15.21a2 2 0 00-1.806.547M8 4h8l-1 1v5.172a2 2 0 00.586 1.414l5 5c1.26 1.26.367 3.414-1.415 3.414H4.828c-1.782 0-2.674-2.154-1.414-3.414l5-5A2 2 0 009 8.172V5L8 4z"/>
+                        </svg>
+                      </div>
+                      <div class="font-semibold">Repairs</div>
+                    </div>
+                    <div class="text-sm">
+                      <div class="w-12 h-12 bg-green-100 rounded-full mx-auto mb-2 flex items-center justify-center">
+                        <svg class="w-6 h-6 text-green-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7l4-4 4 4m0 6l-4 4-4-4"/>
+                        </svg>
+                      </div>
+                      <div class="font-semibold">Installation</div>
+                    </div>
+                    <div class="text-sm">
+                      <div class="w-12 h-12 bg-green-100 rounded-full mx-auto mb-2 flex items-center justify-center">
+                        <svg class="w-6 h-6 text-green-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                        </svg>
+                      </div>
+                      <div class="font-semibold">Emergency</div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              
+              <!-- Mobile Mockup -->
+              <div class="absolute -bottom-8 -right-8 w-32 bg-gray-800 rounded-lg p-2 shadow-xl">
+                <div class="bg-white rounded overflow-hidden">
+                  <div class="bg-green-600 text-white p-2 text-xs text-center font-bold">
+                    FLOW MASTER PLUMBING
+                  </div>
+                  <div class="p-2 text-xs">
+                    <div class="font-semibold mb-1">24/7 PLUMBING SERVICES</div>
+                    <div class="text-gray-600 mb-2">EMERGENCY REPAIRS</div>
+                    <button class="bg-green-600 text-white px-2 py-1 rounded text-xs w-full">
+                      Call Now
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Case Study Content -->
+            <div class="space-y-6">
+              <div>
+                <h2 class="text-3xl md:text-4xl font-bold text-white font-mono uppercase tracking-wider mb-4">
+                  Plumbing Contractor
+                </h2>
+                <h3 class="text-2xl font-bold text-amber-400 mb-6">Case Study</h3>
+              </div>
+
+              <!-- Star Rating -->
+              <div class="flex space-x-1 mb-6">
+                <svg class="w-8 h-8 text-orange-400" fill="currentColor" viewBox="0 0 20 20">
+                  <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
+                </svg>
+                <svg class="w-8 h-8 text-orange-400" fill="currentColor" viewBox="0 0 20 20">
+                  <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
+                </svg>
+                <svg class="w-8 h-8 text-orange-400" fill="currentColor" viewBox="0 0 20 20">
+                  <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
+                </svg>
+                <svg class="w-8 h-8 text-orange-400" fill="currentColor" viewBox="0 0 20 20">
+                  <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
+                </svg>
+                <svg class="w-8 h-8 text-orange-400" fill="currentColor" viewBox="0 0 20 20">
+                  <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
+                </svg>
+              </div>
+
+              <!-- Testimonial -->
+              <blockquote class="text-gray-300 text-lg leading-relaxed mb-6">
+                "Our emergency calls doubled after launching the new site. The 24/7 contact form and service area map have been incredibly effective for lead generation."
+              </blockquote>
+
+              <!-- Client Info -->
+              <div class="flex items-center space-x-4 mb-8">
+                <div class="w-12 h-12 bg-gray-700 rounded-full flex items-center justify-center">
+                  <span class="text-amber-400 font-semibold">TC</span>
+                </div>
+                <div>
+                  <div class="font-semibold text-white">Tom C.</div>
+                  <div class="text-gray-400">Denver, CO</div>
+                </div>
+              </div>
+
+              <!-- CTA Button -->
+              <div>
+                <a href="/case-studies" class="inline-block bg-amber-400 hover:bg-amber-500 text-black px-8 py-3 rounded-md font-semibold font-mono uppercase tracking-wide transition-colors">
+                  View Case Study
+                </a>
+              </div>
+
+              <!-- Results Stats -->
+              <div class="grid grid-cols-3 gap-4 pt-8 border-t border-gray-800">
+                <div class="text-center">
+                  <div class="text-2xl font-bold text-amber-400 font-mono">200%</div>
+                  <div class="text-sm text-gray-400">More Calls</div>
+                </div>
+                <div class="text-center">
+                  <div class="text-2xl font-bold text-emerald-400 font-mono">2.3s</div>
+                  <div class="text-sm text-gray-400">Load Time</div>
+                </div>
+                <div class="text-center">
+                  <div class="text-2xl font-bold text-rose-400 font-mono">96%</div>
+                  <div class="text-sm text-gray-400">Mobile Score</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Navigation Arrows -->
+      <button class="absolute left-4 top-1/2 transform -translate-y-1/2 bg-gray-800 hover:bg-gray-700 text-white p-3 rounded-full transition-colors z-10" id="case-prev-btn">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"/>
+        </svg>
+      </button>
+      <button class="absolute right-4 top-1/2 transform -translate-y-1/2 bg-gray-800 hover:bg-gray-700 text-white p-3 rounded-full transition-colors z-10" id="case-next-btn">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/>
+        </svg>
+      </button>
+
+      <!-- Dots Indicator -->
+      <div class="flex justify-center space-x-2 mt-8">
+        <button class="w-3 h-3 rounded-full bg-amber-400 transition-colors case-dot active" data-slide="0"></button>
+        <button class="w-3 h-3 rounded-full bg-gray-600 hover:bg-gray-500 transition-colors case-dot" data-slide="1"></button>
+        <button class="w-3 h-3 rounded-full bg-gray-600 hover:bg-gray-500 transition-colors case-dot" data-slide="2"></button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<script>
+  // Case Study Carousel functionality
+  const caseTrack = document.getElementById('case-carousel-track');
+  const casePrevBtn = document.getElementById('case-prev-btn');
+  const caseNextBtn = document.getElementById('case-next-btn');
+  const caseDots = document.querySelectorAll('.case-dot');
+  
+  let caseCurrentSlide = 0;
+  const caseTotalSlides = 3;
+
+  function updateCaseCarousel() {
+    if (!caseTrack) return;
+    
+    const translateX = -caseCurrentSlide * 100;
+    caseTrack.style.transform = `translateX(${translateX}%)`;
+    
+    // Update dots
+    caseDots.forEach((dot, index) => {
+      if (index === caseCurrentSlide) {
+        dot.classList.add('active');
+        dot.classList.remove('bg-gray-600');
+        dot.classList.add('bg-amber-400');
+      } else {
+        dot.classList.remove('active');
+        dot.classList.remove('bg-amber-400');
+        dot.classList.add('bg-gray-600');
+      }
+    });
+  }
+
+  function caseNextSlide() {
+    caseCurrentSlide = (caseCurrentSlide + 1) % caseTotalSlides;
+    updateCaseCarousel();
+  }
+
+  function casePrevSlide() {
+    caseCurrentSlide = (caseCurrentSlide - 1 + caseTotalSlides) % caseTotalSlides;
+    updateCaseCarousel();
+  }
+
+  // Only add event listeners if elements exist
+  if (caseTrack && casePrevBtn && caseNextBtn) {
+    // Event listeners
+    caseNextBtn.addEventListener('click', caseNextSlide);
+    casePrevBtn.addEventListener('click', casePrevSlide);
+
+    caseDots.forEach((dot, index) => {
+      dot.addEventListener('click', () => {
+        caseCurrentSlide = index;
+        updateCaseCarousel();
+      });
+    });
+
+    // Auto-play carousel
+    setInterval(caseNextSlide, 10000);
+  }
+</script>

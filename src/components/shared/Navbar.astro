@@ -1,0 +1,159 @@
+---
+import Button from "../Home/ui/Button.astro"
+---
+
+<nav class="bg-black shadow-lg sticky top-0 z-50 border-b-[2px] border-transparent [border-image:linear-gradient(to_right,black,gray,black)_1]">
+  <div class="max-w-7xl mx-auto px-4">
+    <div class="flex justify-between items-center h-16">
+      <!-- Logo/Home -->
+      <a href="/" class="text-2xl font-bold text-white hover:text-amber-400 transition-colors flex gap-4 items-center">
+        <!-- Hex icon -->
+        <svg width="42" height="48" viewBox="0 0 60 68" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <!-- Hex -->
+        <polygon points="30,0 60,17 60,51 30,68 0,51 0,17" fill="#F5A623"/>
+
+        <!-- Sledgehammer centered at 30,34 -->
+        <g transform="translate(30,34)">
+            <!-- Head -->
+            <rect x="-16" y="-22" width="32" height="18" rx="2" fill="#000000"/>
+            <!-- Head side shading -->
+            <rect x="10" y="-22" width="6" height="18" rx="1.5" fill="#000000"/>
+            <rect x="-16" y="-22" width="6" height="18" rx="1.5" fill="#000000"/>
+            <!-- Eye hole -->
+            <rect x="-4" y="-10" width="8" height="7" rx="1.5" fill="#000000"/>
+            <!-- Handle -->
+            <rect x="-4" y="-5" width="8" height="30" rx="3" fill="#000000"/>
+            <!-- End knob -->
+            <rect x="-5" y="24" width="10" height="5" rx="2.5" fill="#000000"/>
+        </g>
+        </svg>
+
+        <!-- Wordmark -->
+        <div class="flex flex-col leading-none">
+            <span class="text-white font-bold text-xl tracking-widest font-mono group-hover:text-amber-400 transition-colors">
+            BUILDPRO
+            </span>
+            <span class="text-amber-400 text-[9px] tracking-[0.4em] font-mono uppercase">
+            Contractors
+            </span>
+        </div>
+      </a>
+
+      <!-- Desktop Navigation -->
+      <div class="hidden md:flex items-center space-x-8">
+        <ul class="flex space-x-8 font-mono uppercase">
+          <li>
+            <a href="/reviews" class="text-white hover:text-amber-400 font-medium transition-colors relative group">
+              Reviews
+              <span class="absolute -bottom-1 left-0 w-0 h-0.5 bg-amber-400 transition-all group-hover:w-full"></span>
+            </a>
+          </li>
+          <li>
+            <a href="/our-work" class="text-white hover:text-amber-400 font-medium transition-colors relative group">
+              Our Work
+              <span class="absolute -bottom-1 left-0 w-0 h-0.5 bg-amber-400 transition-all group-hover:w-full"></span>
+            </a>
+          </li>
+          <li>
+            <a href="/trades-we-serve" class="text-white hover:text-amber-400 font-medium transition-colors relative group">
+              Trades We Serve
+              <span class="absolute -bottom-1 left-0 w-0 h-0.5 bg-amber-400 transition-all group-hover:w-full"></span>
+            </a>
+          </li>
+          <li>
+            <a href="/what-we-do" class="text-white hover:text-amber-400 font-medium transition-colors relative group">
+              What We Do
+              <span class="absolute -bottom-1 left-0 w-0 h-0.5 bg-amber-400 transition-all group-hover:w-full"></span>
+            </a>
+          </li>
+          <li>
+            <a href="/about" class="text-white hover:text-amber-400 font-medium transition-colors relative group">
+              About
+              <span class="absolute -bottom-1 left-0 w-0 h-0.5 bg-amber-400 transition-all group-hover:w-full"></span>
+            </a>
+          </li>
+          <li>
+            <a href="/contact" class="text-white hover:text-amber-400 font-medium transition-colors relative group">
+              Contact
+              <span class="absolute -bottom-1 left-0 w-0 h-0.5 bg-amber-400 transition-all group-hover:w-full"></span>
+            </a>
+          </li>
+        </ul>
+        
+        <!-- CTA Button -->
+        <Button variant="primary" size="md">
+            Schedule a Call with Us
+        </Button>
+      </div>
+
+      <!-- Mobile menu button -->
+      <button class="md:hidden flex flex-col space-y-1 p-2" id="mobile-menu-btn" aria-label="Toggle menu">
+        <span class="w-6 h-0.5 bg-white-600 transition-all duration-300" id="line1"></span>
+        <span class="w-6 h-0.5 bg-white-600 transition-all duration-300" id="line2"></span>
+        <span class="w-6 h-0.5 bg-white-600 transition-all duration-300" id="line3"></span>
+      </button>
+    </div>
+
+    <!-- Mobile Navigation Menu -->
+    <div class="md:hidden fixed inset-x-0 top-16 bg-white shadow-lg transform -translate-y-full transition-transform duration-300 ease-in-out z-40" id="mobile-menu">
+      <div class="px-4 py-6 space-y-4">
+        <a href="/" class="block text-white-700 hover:text-blue-600 font-medium py-2 transition-colors">Home</a>
+        <a href="/reviews" class="block text-white-700 hover:text-blue-600 font-medium py-2 transition-colors">Reviews</a>
+        <a href="/our-work" class="block text-white-700 hover:text-blue-600 font-medium py-2 transition-colors">Our Work</a>
+        <a href="/trades-we-serve" class="block text-white-700 hover:text-blue-600 font-medium py-2 transition-colors">Trades We Serve</a>
+        <a href="/what-we-do" class="block text-white-700 hover:text-blue-600 font-medium py-2 transition-colors">What We Do</a>
+        <a href="/about" class="block text-white-700 hover:text-blue-600 font-medium py-2 transition-colors">About</a>
+        <a href="/contact" class="block text-white-700 hover:text-blue-600 font-medium py-2 transition-colors">Contact</a>
+        <a href="/schedule" class="block bg-amber-400 hover:bg-blue-700 text-white px-6 py-3 rounded-md font-semibold transition-colors text-center mt-4">
+          Schedule a Call with Us
+        </a>
+      </div>
+    </div>
+  </div>
+</nav>
+
+<script>
+  // Mobile menu toggle
+  const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+  const mobileMenu = document.getElementById('mobile-menu');
+  const line1 = document.getElementById('line1');
+  const line2 = document.getElementById('line2');
+  const line3 = document.getElementById('line3');
+
+  if (mobileMenuBtn && mobileMenu && line1 && line2 && line3) {
+    mobileMenuBtn.addEventListener('click', () => {
+      const isOpen = mobileMenu.classList.contains('translate-y-0');
+      
+      if (isOpen) {
+        // Close menu
+        mobileMenu.classList.remove('translate-y-0');
+        mobileMenu.classList.add('-translate-y-full');
+        // Reset hamburger
+        line1.classList.remove('rotate-45', 'translate-y-1.5');
+        line2.classList.remove('opacity-0');
+        line3.classList.remove('-rotate-45', '-translate-y-1.5');
+      } else {
+        // Open menu
+        mobileMenu.classList.remove('-translate-y-full');
+        mobileMenu.classList.add('translate-y-0');
+        // Animate to X
+        line1.classList.add('rotate-45', 'translate-y-1.5');
+        line2.classList.add('opacity-0');
+        line3.classList.add('-rotate-45', '-translate-y-1.5');
+      }
+    });
+
+    // Close menu when clicking on a link
+    const mobileLinks = mobileMenu.querySelectorAll('a');
+    mobileLinks.forEach(link => {
+      link.addEventListener('click', () => {
+        mobileMenu.classList.remove('translate-y-0');
+        mobileMenu.classList.add('-translate-y-full');
+        // Reset hamburger
+        line1.classList.remove('rotate-45', 'translate-y-1.5');
+        line2.classList.remove('opacity-0');
+        line3.classList.remove('-rotate-45', '-translate-y-1.5');
+      });
+    });
+  }
+</script>
